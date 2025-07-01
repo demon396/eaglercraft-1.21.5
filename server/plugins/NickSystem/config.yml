@@ -1,0 +1,13 @@
+BungeeCord: false
+Lobby: false
+Prefix: '&8[&5Nick&8] &7'
+MessageNick: '&7You are now playing as&8: &e%nick%&8.'
+MessageUnnick: '&7You are no longer hidden&8.'
+ChatFormat: ' &a%nick%&8: &r%message%'
+TabListName: '&a%nick%'
+ItemOnJoin: true
+ItemMaterial: NAME_TAG
+ItemName: '&5Nick'
+ItemSlot: 5
+ItemNameEnabled: '&5Nick &7• &aEnabled'
+ItemNameDisabled: '&5Nick &7• &cDisabled'

@@ -1,0 +1,12 @@
+CFGVER: 1.0
+prefix: '&6[&4SHT 4 &6] '
+tpmessage: '&6%player% &chas been teleported to the hub'
+permissionmsg: '&cYou don''t have permission to execute this command.'
+permissionhubstick: '&cYou don''t have permission to execute this command.'
+hub:
+  world: world
+  x: -783.4566872335295
+  y: 68.0
+  z: -567.3844647030046
+  yaw: 97.3000259399414
+  pitch: 66.75000762939453

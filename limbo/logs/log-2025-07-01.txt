@@ -1,0 +1,10 @@
+19:40:32.353 INFO  Limbo -- Starting server...
+19:40:35.846 INFO  Limbo -- Server started on localhost/127.0.0.1:25566
+19:43:43.934 INFO  Limbo -- Player demon___22222222 connected (/127.0.0.1:38512) [V1_12_2]
+19:43:50.646 INFO  Limbo -- Player demon___22222222 disconnected
+19:45:13.093 INFO  Limbo -- Player demon___22222222 connected (/127.0.0.1:42896) [V1_12_2]
+19:45:17.272 INFO  Limbo -- Player demon___22222222 disconnected
+19:45:21.493 INFO  Limbo -- Player demon___22222222 connected (/127.0.0.1:57208) [V1_12_2]
+19:45:26.764 INFO  Limbo -- Player demon___22222222 disconnected
+19:45:29.983 INFO  Limbo -- Player demon___22222222 connected (/127.0.0.1:34074) [V1_12_2]
+19:45:34.041 INFO  Limbo -- Player demon___22222222 disconnected

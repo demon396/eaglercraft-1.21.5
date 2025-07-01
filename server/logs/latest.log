@@ -1,0 +1,996 @@
+[19:40:38] [ServerMain/INFO]: [bootstrap] Running Java 21 (OpenJDK 64-Bit Server VM 21.0.7+6-LTS; Microsoft Microsoft-11369942) on Linux 6.8.0-1027-azure (amd64)
+[19:40:38] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.5-113-main@ba7fb23 (2025-06-10T23:34:22Z) for Minecraft 1.21.5
+[19:40:39] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[19:40:44] [ServerMain/ERROR]: [DirectoryProviderSource] Error loading plugin: java.lang.IllegalArgumentException: Directory 'plugins/.paper-remapped/rtp-1.2.0.jar' does not contain a paper-plugin.yml or plugin.yml! Could not determine plugin type, cannot load a plugin from it!
+java.lang.RuntimeException: java.lang.IllegalArgumentException: Directory 'plugins/.paper-remapped/rtp-1.2.0.jar' does not contain a paper-plugin.yml or plugin.yml! Could not determine plugin type, cannot load a plugin from it!
+	at io.papermc.paper.plugin.provider.source.FileProviderSource.registerProviders(FileProviderSource.java:85) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.provider.source.DirectoryProviderSource.registerProviders(DirectoryProviderSource.java:52) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.provider.source.DirectoryProviderSource.registerProviders(DirectoryProviderSource.java:17) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.util.EntrypointUtil.registerProvidersFromSource(EntrypointUtil.java:15) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.PluginInitializerManager.load(PluginInitializerManager.java:113) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.Main.main(Main.java:111) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.PaperBootstrap.boot(PaperBootstrap.java:21) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.craftbukkit.Main.main(Main.java:243) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paperclip.Paperclip.lambda$main$0(Paperclip.java:42) ~[app:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: java.lang.IllegalArgumentException: Directory 'plugins/.paper-remapped/rtp-1.2.0.jar' does not contain a paper-plugin.yml or plugin.yml! Could not determine plugin type, cannot load a plugin from it!
+	... 10 more
+[19:40:47] [ServerMain/ERROR]: [DirectoryProviderSource] Error loading plugin: java.lang.IllegalArgumentException: Directory 'plugins/.paper-remapped/tpa-1.5.0-forge-1.20.1 (1).jar' does not contain a paper-plugin.yml or plugin.yml! Could not determine plugin type, cannot load a plugin from it!
+java.lang.RuntimeException: java.lang.IllegalArgumentException: Directory 'plugins/.paper-remapped/tpa-1.5.0-forge-1.20.1 (1).jar' does not contain a paper-plugin.yml or plugin.yml! Could not determine plugin type, cannot load a plugin from it!
+	at io.papermc.paper.plugin.provider.source.FileProviderSource.registerProviders(FileProviderSource.java:85) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.provider.source.DirectoryProviderSource.registerProviders(DirectoryProviderSource.java:52) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.provider.source.DirectoryProviderSource.registerProviders(DirectoryProviderSource.java:17) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.util.EntrypointUtil.registerProvidersFromSource(EntrypointUtil.java:15) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.PluginInitializerManager.load(PluginInitializerManager.java:113) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.Main.main(Main.java:111) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.PaperBootstrap.boot(PaperBootstrap.java:21) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.craftbukkit.Main.main(Main.java:243) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paperclip.Paperclip.lambda$main$0(Paperclip.java:42) ~[app:?]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: java.lang.IllegalArgumentException: Directory 'plugins/.paper-remapped/tpa-1.5.0-forge-1.20.1 (1).jar' does not contain a paper-plugin.yml or plugin.yml! Could not determine plugin type, cannot load a plugin from it!
+	... 10 more
+[19:40:47] [ServerMain/INFO]: [PluginInitializerManager] Initialized 43 plugins
+[19:40:47] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (2):
+ - EconomyShopGUI (6.13.3), SuperEnchants (3.1.9)
+[19:40:47] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (41):
+ - AntiCheat (1.0), AntiXRay (1.9.0), AuctionHouse (3.7.1), AutomaticBroadcast (1.9.2), Citizens (2.0.13-SNAPSHOT (build 1130)), ClearLag (3.2.2), CommandNPC (1.9.1), CustomEnchantments3 (1.2.0-lite-r.3), CustomEnderChest (1.13.1), EasyKits (2.3.7), EasyRanks (1.3.2), FakePlayersOnline (0.1.8), ImageMaps (1.0.10), LuckPerms (5.5.8), McMoney (1.2.1), Multiverse-Core (5.0.2), MyCommand (5.7.5), NickSystem (1.11), OpenAudioMc (6.10.11), PetCreeper (1.13.10), PropertyGuardReloaded (2.0), RandomTP (1.7.4), Sell (1.0.0), ServerSigns (4.10.1), SetHomes (1.3.0), SetSpawn (2.3.5), Shop (1.4.8), ShopPlusPlus (2.0.0), Shopkeepers (2.23.8), SilkSpawners_v2 (2.3.2), SimpleHubTeleport4 (4.1.1), SimpleTpa (2.3), SuperVanish (6.2.12), UberEnchant (8.11.7), ViaBackwards (5.3.2), ViaRewind (4.0.7), ViaVersion (5.3.2), WorldEdit (7.3.14+7149-8bea01b), WorldGuard (7.0.14+2339-43997ec), gMoney (1.9.4), voicechat (2.5.26)
+[19:41:04] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Blindness' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'HealthSteal' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Bleed' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Lightning' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Teleport' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Jetpack' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Explosive' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Excavator' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Autosmelt' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Freeze' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Confusion' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Multishoot' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Dash' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Bloodlust' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Shockwave' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Veinminer' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'XPBoost' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Enlightened' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Enderaura' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Frostbite' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Leap' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Speed' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Magnet' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Growth' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Detonate' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Backstabber' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Piercing' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Deflecting' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Bait' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Angler' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Abiding' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Disarm' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Archer' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Farmer' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Decapitation' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Dismantle' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Famine' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Spotlight' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Feast' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Updraft' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Lavawalker' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Doublestrike' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Timber' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Missile' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Critical' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Inflame' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Nightowl' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Headshot' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Arrowstorm' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Hook' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Gravity' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Adrenaline' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Resilience' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Coward' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Weaken' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Withering' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Heavy' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Lightweight' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Blastoff' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Flippers' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Harvester' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'DragonHunter' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Ascend' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'HellHunter' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Cubism' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Vanish' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Dodge' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Predator' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Slaughter' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'SkullCrusher' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Ninja' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Thanos' registered successfully.
+[19:41:07] [ServerMain/INFO]: [SuperEnchants] Custom enchantment 'Consume' registered successfully.
+[19:41:10] [ServerMain/INFO]: Loaded 1373 recipes
+[19:41:10] [ServerMain/INFO]: Loaded 1484 advancements
+[19:41:10] [Server thread/INFO]: Starting minecraft server version 1.21.5
+[19:41:10] [Server thread/INFO]: Loading properties
+[19:41:10] [Server thread/INFO]: This server is running Paper version 1.21.5-113-main@ba7fb23 (2025-06-10T23:34:22Z) (Implementing API version 1.21.5-R0.1-SNAPSHOT)
+[19:41:11] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[19:41:11] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[19:41:11] [Server thread/INFO]: Using 4 threads for Netty based IO
+[19:41:11] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[19:41:11] [Server thread/INFO]: [ChunkTaskScheduler] Chunk system is using population gen parallelism: true
+[19:41:12] [Server thread/INFO]: Default game type: SURVIVAL
+[19:41:12] [Server thread/INFO]: Generating keypair
+[19:41:12] [Server thread/INFO]: Starting Minecraft server on *:25565
+[19:41:12] [Server thread/INFO]: Using epoll channel type
+[19:41:12] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[19:41:12] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[19:41:13] [Server thread/ERROR]: [ModernPluginLoadingStrategy] Ambiguous plugin name 'Sell' for files 'plugins/.paper-remapped/Sell (1).jar' and 'plugins/.paper-remapped/Sell (1).jar' in 'plugins/.paper-remapped'
+[19:41:13] [Server thread/ERROR]: [ModernPluginLoadingStrategy] Ambiguous plugin name 'AuctionHouse' for files 'plugins/.paper-remapped/AuctionHouse-1.20.4-3.7.1.jar' and 'plugins/.paper-remapped/AuctionHouse-1.20.4-3.7.1.jar' in 'plugins/.paper-remapped'
+[19:41:13] [Server thread/ERROR]: [ModernPluginLoadingStrategy] Could not load 'plugins/.paper-remapped/PropertyGuardReloaded.jar' in 'plugins/.paper-remapped'
+org.bukkit.plugin.UnknownDependencyException: Unknown/missing dependency plugins: [Vault]. Please download and install these plugins to run 'PropertyGuardReloaded'.
+	at io.papermc.paper.plugin.entrypoint.strategy.modern.ModernPluginLoadingStrategy.loadProviders(ModernPluginLoadingStrategy.java:82) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.storage.SimpleProviderStorage.enter(SimpleProviderStorage.java:38) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.entrypoint.LaunchEntryPointHandler.enter(LaunchEntryPointHandler.java:39) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.craftbukkit.CraftServer.loadPlugins(CraftServer.java:567) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:235) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1161) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:308) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[19:41:13] [Server thread/ERROR]: [ModernPluginLoadingStrategy] Could not load 'plugins/.paper-remapped/RandomTeleport.jar' in 'plugins/.paper-remapped'
+org.bukkit.plugin.UnknownDependencyException: Unknown/missing dependency plugins: [Vault]. Please download and install these plugins to run 'RandomTP'.
+	at io.papermc.paper.plugin.entrypoint.strategy.modern.ModernPluginLoadingStrategy.loadProviders(ModernPluginLoadingStrategy.java:82) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.storage.SimpleProviderStorage.enter(SimpleProviderStorage.java:38) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.entrypoint.LaunchEntryPointHandler.enter(LaunchEntryPointHandler.java:39) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.craftbukkit.CraftServer.loadPlugins(CraftServer.java:567) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:235) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1161) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:308) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[19:41:14] [Server thread/WARN]: [org.bukkit.craftbukkit.legacy.CraftLegacy] Initializing Legacy Material Support. Unless you have legacy plugins and/or data this is a bug!
+[19:41:37] [Server thread/WARN]: Legacy plugin Citizens v2.0.13-SNAPSHOT (build 1130) does not specify an api-version.
+[19:41:38] [Server thread/WARN]: Legacy plugin EasyRanks v1.3.2 does not specify an api-version.
+[19:41:38] [Server thread/WARN]: Legacy plugin FakePlayersOnline v0.1.8 does not specify an api-version.
+[19:41:38] [Server thread/WARN]: Legacy plugin Shop v1.4.8 does not specify an api-version.
+[19:41:38] [Server thread/WARN]: Legacy plugin PetCreeper v1.13.10 does not specify an api-version.
+[19:41:38] [Server thread/ERROR]: [ModernPluginLoadingStrategy] Could not load plugin 'PetCreeper.jar' in folder 'plugins/.paper-remapped'
+org.bukkit.plugin.InvalidPluginException: java.lang.NoClassDefFoundError: net/minecraft/server/v1_7_R4/EntityLiving
+	at io.papermc.paper.plugin.provider.type.spigot.SpigotPluginProvider.createInstance(SpigotPluginProvider.java:129) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.provider.type.spigot.SpigotPluginProvider.createInstance(SpigotPluginProvider.java:35) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.entrypoint.strategy.modern.ModernPluginLoadingStrategy.loadProviders(ModernPluginLoadingStrategy.java:116) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.storage.SimpleProviderStorage.enter(SimpleProviderStorage.java:38) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.entrypoint.LaunchEntryPointHandler.enter(LaunchEntryPointHandler.java:39) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.craftbukkit.CraftServer.loadPlugins(CraftServer.java:567) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:235) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1161) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:308) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: java.lang.NoClassDefFoundError: net/minecraft/server/v1_7_R4/EntityLiving
+	at java.base/java.lang.Class.forName0(Native Method) ~[?:?]
+	at java.base/java.lang.Class.forName(Class.java:534) ~[?:?]
+	at java.base/java.lang.Class.forName(Class.java:513) ~[?:?]
+	at org.bukkit.plugin.java.PluginClassLoader.<init>(PluginClassLoader.java:78) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.provider.type.spigot.SpigotPluginProvider.createInstance(SpigotPluginProvider.java:125) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	... 9 more
+Caused by: java.lang.ClassNotFoundException: net.minecraft.server.v1_7_R4.EntityLiving
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:197) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:164) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[?:?]
+	at java.base/java.lang.Class.forName0(Native Method) ~[?:?]
+	at java.base/java.lang.Class.forName(Class.java:534) ~[?:?]
+	at java.base/java.lang.Class.forName(Class.java:513) ~[?:?]
+	at org.bukkit.plugin.java.PluginClassLoader.<init>(PluginClassLoader.java:78) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.provider.type.spigot.SpigotPluginProvider.createInstance(SpigotPluginProvider.java:125) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	... 9 more
+[19:41:38] [Server thread/WARN]: Legacy plugin McMoney v1.2.1 does not specify an api-version.
+[19:41:39] [Server thread/WARN]: Legacy plugin SetSpawn v2.3.5 does not specify an api-version.
+[19:41:39] [Server thread/WARN]: Legacy plugin CommandNPC v1.9.1 does not specify an api-version.
+[19:41:39] [Server thread/WARN]: Legacy plugin Sell v1.0.0 does not specify an api-version.
+[19:41:39] [Server thread/WARN]: Legacy plugin NickSystem v1.11 does not specify an api-version.
+[19:41:39] [Server thread/WARN]: Legacy plugin AntiCheat v1.0 does not specify an api-version.
+[19:41:40] [Server thread/WARN]: Legacy plugin SimpleHubTeleport4 v4.1.1 does not specify an api-version.
+[19:41:40] [Server thread/WARN]: Legacy plugin gMoney v1.9.4 does not specify an api-version.
+[19:41:40] [Server thread/INFO]: [WorldEdit] Loading server plugin WorldEdit v7.3.14+7149-8bea01b
+[19:41:43] [Server thread/INFO]: Got request to register class com.sk89q.worldedit.bukkit.BukkitServerInterface with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@3be736a2]
+[19:41:43] [Server thread/INFO]: [ViaVersion] Loading server plugin ViaVersion v5.3.2
+[19:41:43] [Server thread/INFO]: [ViaVersion] ViaVersion 5.3.2 is now loaded. Registering protocol transformers and injecting...
+[19:41:44] [Via-Mappingloader-0/INFO]: [ViaVersion] Loading block connection mappings ...
+[19:41:45] [Via-Mappingloader-0/INFO]: [ViaVersion] Using FastUtil Long2ObjectOpenHashMap for block connections
+[19:41:46] [Server thread/INFO]: [ViaBackwards] Loading translations...
+[19:41:46] [Server thread/INFO]: [ViaBackwards] Registering protocols...
+[19:41:47] [Server thread/INFO]: [ViaRewind] Registering protocols...
+[19:41:48] [Server thread/INFO]: [WorldGuard] Loading server plugin WorldGuard v7.0.14+2339-43997ec
+[19:41:48] [Server thread/INFO]: [ViaBackwards] Loading server plugin ViaBackwards v5.3.2
+[19:41:48] [Server thread/INFO]: [Citizens] Loading server plugin Citizens v2.0.13-SNAPSHOT (build 1130)
+[19:41:48] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.8
+[19:41:50] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[19:41:50] [Server thread/INFO]: [CoreLogging] Loading server plugin Multiverse-Core v5.0.2
+[19:41:50] [Server thread/INFO]: [SilkSpawners_v2] Loading server plugin SilkSpawners_v2 v2.3.2
+[19:41:50] [Server thread/INFO]: [EasyRanks] Loading server plugin EasyRanks v1.3.2
+[19:41:50] [Server thread/INFO]: [OpenAudioMc] Loading server plugin OpenAudioMc v6.10.11
+[19:41:50] [Server thread/INFO]: [ViaRewind] Loading server plugin ViaRewind v4.0.7
+[19:41:50] [Server thread/INFO]: [FakePlayersOnline] Loading server plugin FakePlayersOnline v0.1.8
+[19:41:50] [Server thread/INFO]: [Shop] Loading server plugin Shop v1.4.8
+[19:41:50] [Server thread/INFO]: [SetHomes] Loading server plugin SetHomes v1.3.0
+[19:41:50] [Server thread/INFO]: [McMoney] Loading server plugin McMoney v1.2.1
+[19:41:50] [Server thread/INFO]: [SuperEnchants] Loading server plugin SuperEnchants v3.1.9
+[19:41:50] [Server thread/INFO]: [Shopkeepers] Loading server plugin Shopkeepers v2.23.8
+[19:41:53] [Server thread/INFO]: [Shopkeepers] Loaded all plugin classes (2339 ms).
+[19:41:53] [Server thread/INFO]: [Shopkeepers] Compatibility provider loaded: 1_21_R5_paper
+[19:41:53] [Server thread/INFO]: [Shopkeepers] Loading config.
+[19:41:53] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': HAPPY_GHAST
+[19:41:53] [Server thread/WARN]: [Shopkeepers] Config: All existing entity type names can be found here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html
+[19:41:53] [Server thread/INFO]: [Shopkeepers] Loading language file: language-en-default.yml
+[19:41:53] [Server thread/WARN]: [Shopkeepers] Config: Invalid living entity type name in 'enabled-living-shops': HAPPY_GHAST
+[19:41:53] [Server thread/WARN]: [Shopkeepers] Config: All existing entity type names can be found here: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html
+[19:41:53] [Server thread/INFO]: [Shopkeepers] Registering WorldGuard flag 'allow-shop'.
+[19:41:53] [Server thread/INFO]: [Shopkeepers] Registering defaults.
+[19:41:53] [Server thread/INFO]: [ShopPlusPlus] Loading server plugin ShopPlusPlus v2.0.0
+[19:41:53] [Server thread/INFO]: [CustomEnderChest] Loading server plugin CustomEnderChest v1.13.1
+[19:41:53] [Server thread/INFO]: [ClearLag] Loading server plugin ClearLag v3.2.2
+[19:41:53] [Server thread/INFO]: [CustomEnchantments3] Loading server plugin CustomEnchantments3 v1.2.0-lite-r.3
+[19:41:53] [Server thread/INFO]: [SetSpawn] Loading server plugin SetSpawn v2.3.5
+[19:41:53] [Server thread/INFO]: [EasyKits] Loading server plugin EasyKits v2.3.7
+[19:41:53] [Server thread/INFO]: [CommandNPC] Loading server plugin CommandNPC v1.9.1
+[19:41:53] [Server thread/INFO]: [SuperVanish] Loading server plugin SuperVanish v6.2.12
+[19:41:53] [Server thread/INFO]: [Sell] Loading server plugin Sell v1.0.0
+[19:41:53] [Server thread/INFO]: [AutomaticBroadcast] Loading server plugin AutomaticBroadcast v1.9.2
+[19:41:53] [Server thread/INFO]: [AuctionHouse] Loading server plugin AuctionHouse v3.7.1
+[19:41:53] [Server thread/INFO]: [NickSystem] Loading server plugin NickSystem v1.11
+[19:41:53] [Server thread/INFO]: [SimpleTpa] Loading server plugin SimpleTpa v2.3
+[19:41:53] [Server thread/INFO]: [ServerSigns] Loading server plugin ServerSigns v4.10.1
+[19:41:53] [Server thread/INFO]: [AntiXRay] Loading server plugin AntiXRay v1.9.0
+[19:41:53] [Server thread/INFO]: [AntiCheat] Loading server plugin AntiCheat v1.0
+[19:41:53] [Server thread/INFO]: [ImageMaps] Loading server plugin ImageMaps v1.0.10
+[19:41:53] [Server thread/INFO]: [EconomyShopGUI] Loading server plugin EconomyShopGUI v6.13.3
+[19:41:53] [Server thread/INFO]: [UberEnchant] Loading server plugin UberEnchant v8.11.7
+[19:41:53] [Server thread/INFO]: [SimpleHubTeleport4] Loading server plugin SimpleHubTeleport4 v4.1.1
+[19:41:53] [Server thread/INFO]: [gMoney] Loading server plugin gMoney v1.9.4
+[19:41:53] [Server thread/INFO]: [voicechat] Loading server plugin voicechat v2.5.26
+[19:41:53] [Server thread/INFO]: [MyCommand] Loading server plugin MyCommand v5.7.5
+[19:41:53] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[19:41:53] [Server thread/INFO]: [WorldEdit] Enabling WorldEdit v7.3.14+7149-8bea01b
+[19:41:53] [Server thread/INFO]: Registering commands with com.sk89q.worldedit.bukkit.BukkitServerInterface
+[19:41:53] [Server thread/INFO]: WEPIF: Using the Bukkit Permissions API.
+[19:41:54] [Server thread/INFO]: Using com.sk89q.worldedit.bukkit.adapter.impl.v1_21_5.PaperweightAdapter as the Bukkit adapter
+[19:41:58] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.8
+[19:42:00] [Server thread/INFO]:         __    
+[19:42:00] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.8
+[19:42:00] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
+[19:42:00] [Server thread/INFO]: 
+[19:42:01] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[19:42:03] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[19:42:04] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[19:42:04] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 6780ms)
+[19:42:04] [Server thread/INFO]: [ViaRewind] Enabling ViaRewind v4.0.7
+[19:42:04] [Server thread/INFO]: [SuperEnchants] Enabling SuperEnchants v3.1.9
+[19:42:04] [Server thread/INFO]: [SuperEnchants] Loading SuperEnchants v3.1.9 by Aznos
+[19:42:04] [Server thread/INFO]: [SuperEnchants] -------------------------------------
+[19:42:04] [Server thread/INFO]: [SuperEnchants] If you'd like to support SuperEnchants and you find it useful, please consider donating at: https://buymeacoffee.com/aznos
+[19:42:04] [Server thread/INFO]: [SuperEnchants] -------------------------------------
+[19:42:04] [Server thread/WARN]: [SuperEnchants] Could not save lang_en.yml to plugins/SuperEnchants/lang_en.yml because lang_en.yml already exists.
+[19:42:04] [Server thread/WARN]: [SuperEnchants] Could not save lang_de.yml to plugins/SuperEnchants/lang_de.yml because lang_de.yml already exists.
+[19:42:04] [Server thread/WARN]: [SuperEnchants] Could not save lang_pt.yml to plugins/SuperEnchants/lang_pt.yml because lang_pt.yml already exists.
+[19:42:04] [Server thread/WARN]: [SuperEnchants] Could not save lang_es.yml to plugins/SuperEnchants/lang_es.yml because lang_es.yml already exists.
+[19:42:04] [Server thread/WARN]: [SuperEnchants] Could not save lang_fr.yml to plugins/SuperEnchants/lang_fr.yml because lang_fr.yml already exists.
+[19:42:04] [Server thread/WARN]: [SuperEnchants] Could not save lang_nl.yml to plugins/SuperEnchants/lang_nl.yml because lang_nl.yml already exists.
+[19:42:04] [Server thread/WARN]: [SuperEnchants] Could not save lang_ru.yml to plugins/SuperEnchants/lang_ru.yml because lang_ru.yml already exists.
+[19:42:04] [Server thread/WARN]: [SuperEnchants] Could not save lang_pirate.yml to plugins/SuperEnchants/lang_pirate.yml because lang_pirate.yml already exists.
+[19:42:05] [Server thread/INFO]: [CustomEnderChest] Enabling CustomEnderChest v1.13.1
+[19:42:05] [Server thread/INFO]: [CustomEnderChest] Incompatible server version detected: 1.21.5 . Running into 1.16 API mode.
+[19:42:05] [Server thread/INFO]: [CustomEnderChest] Loading the config file...
+[19:42:05] [Server thread/INFO]: [CustomEnderChest] Config loaded successfully!
+[19:42:05] [Server thread/INFO]: [CustomEnderChest] Using FlatFile system for data. IMPORTANT! We recommend MySQL.
+[19:42:05] [Server thread/INFO]: [CustomEnderChest] CustomEnderChest loaded successfully!
+[19:42:05] [Server thread/INFO]: [gMoney] Enabling gMoney v1.9.4*
+[19:42:05] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[19:42:05] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[19:42:05] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[19:42:05] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[19:42:05] [Server thread/INFO]: Preparing level "world"
+[19:42:10] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[19:42:11] [Server thread/INFO]: Preparing spawn area: 0%
+[19:42:11] [Server thread/INFO]: Preparing spawn area: 0%
+[19:42:11] [Server thread/INFO]: Preparing spawn area: 0%
+[19:42:12] [Server thread/INFO]: Preparing spawn area: 2%
+[19:42:12] [Server thread/INFO]: Preparing spawn area: 2%
+[19:42:13] [Server thread/INFO]: Preparing spawn area: 6%
+[19:42:15] [Server thread/INFO]: Preparing spawn area: 20%
+[19:42:15] [Server thread/INFO]: Preparing spawn area: 20%
+[19:42:15] [Server thread/INFO]: Preparing spawn area: 20%
+[19:42:15] [Server thread/INFO]: Preparing spawn area: 20%
+[19:42:15] [Server thread/INFO]: Preparing spawn area: 20%
+[19:42:15] [Server thread/INFO]: Time elapsed: 5071 ms
+[19:42:15] [Server thread/INFO]: Preparing start region for dimension minecraft:the_nether
+[19:42:15] [Server thread/INFO]: Preparing spawn area: 0%
+[19:42:16] [Server thread/INFO]: Preparing spawn area: 6%
+[19:42:16] [Server thread/INFO]: Time elapsed: 906 ms
+[19:42:16] [Server thread/INFO]: Preparing start region for dimension minecraft:the_end
+[19:42:16] [Server thread/INFO]: Preparing spawn area: 0%
+[19:42:17] [Server thread/INFO]: Preparing spawn area: 38%
+[19:42:17] [Server thread/INFO]: Time elapsed: 597 ms
+[19:42:17] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.3.2
+[19:42:17] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 1.21.5 (770)
+[19:42:17] [Server thread/INFO]: [WorldGuard] Enabling WorldGuard v7.0.14+2339-43997ec
+[19:42:18] [Server thread/INFO]: [WorldGuard] (world) TNT ignition is PERMITTED.
+[19:42:18] [Server thread/INFO]: [WorldGuard] (world) Lighters are PERMITTED.
+[19:42:18] [Server thread/INFO]: [WorldGuard] (world) Lava fire is PERMITTED.
+[19:42:18] [Server thread/INFO]: [WorldGuard] (world) Fire spread is UNRESTRICTED.
+[19:42:18] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world'
+[19:42:18] [Server thread/INFO]: [WorldGuard] (world_nether) TNT ignition is PERMITTED.
+[19:42:18] [Server thread/INFO]: [WorldGuard] (world_nether) Lighters are PERMITTED.
+[19:42:18] [Server thread/INFO]: [WorldGuard] (world_nether) Lava fire is PERMITTED.
+[19:42:18] [Server thread/INFO]: [WorldGuard] (world_nether) Fire spread is UNRESTRICTED.
+[19:42:18] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_nether'
+[19:42:18] [Server thread/INFO]: [WorldGuard] (world_the_end) TNT ignition is PERMITTED.
+[19:42:18] [Server thread/INFO]: [WorldGuard] (world_the_end) Lighters are PERMITTED.
+[19:42:18] [Server thread/INFO]: [WorldGuard] (world_the_end) Lava fire is PERMITTED.
+[19:42:18] [Server thread/INFO]: [WorldGuard] (world_the_end) Fire spread is UNRESTRICTED.
+[19:42:18] [Server thread/INFO]: [WorldGuard] Loaded configuration for world 'world_the_end'
+[19:42:18] [Server thread/INFO]: [WorldGuard] Loading region data...
+[19:42:19] [Server thread/INFO]: [ViaBackwards] Enabling ViaBackwards v5.3.2
+[19:42:19] [Server thread/INFO]: [Citizens] Enabling Citizens v2.0.13-SNAPSHOT (build 1130)*
+[19:42:19] [Server thread/ERROR]: [Citizens] v2.0.13-SNAPSHOT (build 1130) is not compatible with Minecraft v1.21.5 - try upgrading or downgrading Citizens. Disabling.
+[19:42:19] [Server thread/INFO]: [Citizens] Disabling Citizens v2.0.13-SNAPSHOT (build 1130)
+[19:42:19] [Server thread/INFO]: [Multiverse-Core] Enabling Multiverse-Core v5.0.2
+[19:42:22] [Server thread/INFO]: [Multiverse-Core] API service loaded!
+[19:42:22] [Server thread/INFO]: [Multiverse-Core] Version 5.0.2 (API v5.0) Enabled - By dumptruckman, Rigby, fernferret, lithium3141, main--, benwoo1110 and Zax71
+[19:42:22] [Server thread/INFO]: [Multiverse-Core] Help dumptruckman keep this project alive. Become a patron! https://www.patreon.com/dumptruckman
+[19:42:22] [Server thread/INFO]: [Multiverse-Core] One time donations are also appreciated: https://www.paypal.me/dumptruckman
+[19:42:22] [Server thread/INFO]: [SilkSpawners_v2] Enabling SilkSpawners_v2 v2.3.2
+[19:42:22] [Server thread/INFO]: [SilkSpawners] Loading configuration...
+[19:42:22] [Server thread/INFO]: [SilkSpawners] Configuration is up to date
+[19:42:23] [Server thread/INFO]: [SilkSpawners] [INFO]: Starting SilkSpawners v2.3.2
+[19:42:23] [Thread-10/INFO]: [SilkSpawners] [INFO]: Checking for updates
+[19:42:23] [Server thread/INFO]: [SilkSpawners] [INFO]: Loading server platform
+[19:42:23] [Server thread/INFO]: [SilkSpawners] [INFO]: Initialized plugin for bukkit server
+[19:42:23] [Server thread/INFO]: [SilkSpawners] [INFO]: Loading Cross-Version support
+[19:42:23] [Server thread/INFO]: [SilkSpawners] [INFO]: Loaded support for version 1.21.5
+[19:42:23] [Server thread/INFO]: [SilkSpawners] [INFO]: Loading locale file
+[19:42:23] [Server thread/INFO]: [SilkSpawners] [INFO]: Starting bStats integration
+[19:42:23] [Server thread/INFO]: [SilkSpawners] [INFO]: Registering listeners
+[19:42:23] [Server thread/INFO]: [SilkSpawners] [INFO]: Registering commands
+[19:42:23] [Server thread/INFO]: [SilkSpawners] [INFO]: Started SilkSpawners v2.3.2
+[19:42:23] [Server thread/INFO]: [EasyRanks] Enabling EasyRanks v1.3.2*
+[19:42:23] [Server thread/INFO]: [OpenAudioMc] Enabling OpenAudioMc v6.10.11
+[19:42:23] [Server thread/INFO]: [OpenAudioMc] [info] Starting OpenAudioMc, build 1546 by Mats
+[19:42:23] [Server thread/INFO]: [OpenAudioMc] [info] Using the main config file..
+[19:42:23] [Server thread/INFO]: [OpenAudioMc] [info] Starting configuration module
+[19:42:23] [Server thread/INFO]: [OpenAudioMc] [info] Using the main config file..
+[19:42:23] [Server thread/INFO]: [OpenAudioMc] [info] Starting configuration module
+[19:42:23] [Server thread/INFO]: [OpenAudioMc] [info] Detected md_5 chat support, using default user adapter
+[19:42:23] [Thread-10/INFO]: [SilkSpawners] [INFO]: The plugin is up to date (Current release v2.3.2)
+[19:42:24] [Server thread/INFO]: [OpenAudioMc] [info] Skipped 45/45 migrations.
+[19:42:24] [Server thread/INFO]: [OpenAudioMc] [info] ModuleLoaderService: Loading modules from /workspaces/eaglercraft-1.21.5/server/plugins/OpenAudioMc/modules
+[19:42:24] [Server thread/INFO]: [OpenAudioMc] [info] Using networking class com.craftmend.openaudiomc.generic.networking.DefaultNetworkingService
+[19:42:24] [Server thread/INFO]: [OpenAudioMc] [info] Initializing connection service...
+[19:42:24] [Server thread/INFO]: [OpenAudioMc] [info] Starting authentication module
+[19:42:24] [Server thread/INFO]: [OpenAudioMc] [info] Creating account...
+[19:42:27] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Adding spigot tables
+[19:42:27] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for Alias
+[19:42:27] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (alias<->Alias.java)
+[19:42:27] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for ClientDataStore
+[19:42:27] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (client_data_store<->ClientDataStore.java)
+[19:42:27] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for MojangProfile
+[19:42:27] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (mojang_profile<->MojangProfile.java)
+[19:42:27] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for RegionProperties
+[19:42:27] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (region_properties<->RegionProperties.java)
+[19:42:27] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for Speaker
+[19:42:27] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (speaker<->Speaker.java)
+[19:42:27] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for StoredWorldChunk
+[19:42:27] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (stored_world_chunk<->StoredWorldChunk.java)
+[19:42:27] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for TimedRegionProperties
+[19:42:27] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (timed_region_properties<->TimedRegionProperties.java)
+[19:42:27] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for MediaRule
+[19:42:27] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (media_rule<->MediaRule.java)
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] Delaying account init because we're a fresh installation
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] Loading aliases...
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] Loaded 0 aliases
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] Enabling the 1.13 speaker system
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] Starting redstone speaker tick task with interval 5 ticks
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for Playlist
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (playlists<->Playlist.java)
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] Registering storage table for PlaylistEntry
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] DatabaseService: Registering class <-> table (playlist_entries<->PlaylistEntry.java)
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] Loaded 0 media chunks from file.
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] Loading static voice channels..
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] Created static channel: survival
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] Created static channel: off-topic
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] Created static channel: staff-chat
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] Created static channel: admin-chat
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] Loaded 4 static voice channels
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] Plugin WorldGuard is already enabled, running handler
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] Turns out you have WorldGuard installed! enabling regions and the region tasks..
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] Enabling the newer 1.13 regions
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] Scanning 0 regions for duplicates (out of 0 total regions)
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] No duplicate regions found, skipping cleanup...
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] The legacy cdn exporter is disabled, skipping boot.
+[19:42:28] [Server thread/INFO]: [OpenAudioMc] [info] Starting and loading took 49949MS
+[19:42:28] [Server thread/INFO]: [FakePlayersOnline] Enabling FakePlayersOnline v0.1.8*
+[19:42:28] [Server thread/INFO]: [FakePlayersOnline] Failed to connect to plugin Citizens
+[19:42:28] [Server thread/INFO]: [FakePlayersOnline] ProtocolLib is not found!
+[19:42:28] [Server thread/INFO]: [FakePlayersOnline] Internal library of FakePlayersOnline is not compatible with CraftBukkit 1.21.5-113-ba7fb23 (MC: 1.21.5)
+[19:42:28] [Server thread/INFO]: [FakePlayersOnline] You can check updates at http://dev.bukkit.org/server-mods/fakeplayers/
+[19:42:28] [Server thread/ERROR]: Error occurred while enabling FakePlayersOnline v0.1.8 (Is it up to date?)
+java.lang.NoClassDefFoundError: com/comphenix/protocol/events/PacketListener
+	at FakePlayersOnline (1).jar/me.fromgate.fakeplayersonline.FakePlayersOnline.onEnable(FakePlayersOnline.java:111) ~[FakePlayersOnline (1).jar:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:280) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:202) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:520) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:653) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:608) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.loadWorld0(MinecraftServer.java:741) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.loadLevel(MinecraftServer.java:486) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:280) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1161) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:308) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: java.lang.ClassNotFoundException: com.comphenix.protocol.events.PacketListener
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:197) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:164) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[?:?]
+	... 13 more
+[19:42:28] [Server thread/INFO]: [FakePlayersOnline] Disabling FakePlayersOnline v0.1.8
+[19:42:28] [Server thread/INFO]: [Shop] Enabling Shop v1.4.8*
+[19:42:29] [Server thread/ERROR]: Error occurred while enabling Shop v1.4.8 (Is it up to date?)
+java.lang.NoSuchMethodError: 'void org.bukkit.material.MaterialData.<init>(int, byte)'
+	at Shop.jar/com.snowgears.shop.Shop.onEnable(Shop.java:105) ~[Shop.jar:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:280) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:202) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:520) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:653) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:608) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.loadWorld0(MinecraftServer.java:741) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.loadLevel(MinecraftServer.java:486) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:280) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1161) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:308) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[19:42:29] [Server thread/INFO]: [Shop] Disabling Shop v1.4.8
+[19:42:29] [Server thread/INFO]: [SetHomes] Enabling SetHomes v1.3.0
+[19:42:29] [Server thread/INFO]: [SetHomes] Hooked into LuckPerms!
+[19:42:30] [Server thread/INFO]: [McMoney] Enabling McMoney v1.2.1*
+[19:42:30] [Server thread/INFO]: [Shopkeepers] Enabling Shopkeepers v2.23.8
+[19:42:30] [Server thread/INFO]: [ShopPlusPlus] Enabling ShopPlusPlus v2.0.0
+[19:42:30] [Server thread/INFO]: [Shop++] --------------------------------------
+[19:42:30] [Server thread/INFO]: [Shop++]  ____  _                             
+[19:42:30] [Server thread/INFO]: [Shop++] / ___|| |__   ___  _ __    _     _   
+[19:42:30] [Server thread/INFO]: [Shop++] \___ \| '_ \ / _ \| '_ \ _| |_ _| |_ 
+[19:42:30] [Server thread/INFO]: [Shop++]  ___) | | | | (_) | |_) |_   _|_   _|
+[19:42:30] [Server thread/INFO]: [Shop++] |____/|_| |_|\___/| .__/  |_|   |_|  
+[19:42:30] [Server thread/INFO]: [Shop++]                   |_|                
+[19:42:30] [Server thread/INFO]: [Shop++] Version: 2.0.0
+[19:42:30] [Server thread/INFO]: [Shop++] Running on Paper: 1.21.5-113-ba7fb23 (MC: 1.21.5)
+[19:42:30] [Server thread/INFO]: [Shop++] --------------------------------------
+[19:42:30] [Server thread/INFO]: [Shop++] Loaded config file: config.yml
+[19:42:30] [Server thread/INFO]: [Shop++] Loaded language file: en-US
+[19:42:30] [Server thread/WARN]: [Shop++] Verifying if the file plugins/ShopPlusPlus/config.yml has invalid keys...
+[19:42:30] [Server thread/INFO]: [Shop++] The file config.yml has no missing keys, OK.
+[19:42:30] [Server thread/WARN]: [Shop++] Verifying if the file plugins/ShopPlusPlus/languages/en-US.yml has invalid keys...
+[19:42:30] [Server thread/INFO]: [Shop++] The language file en-US.yml has no missing keys, OK.
+[19:42:30] [Server thread/ERROR]: [Shop++] Unable to find the plugin: Vault
+[19:42:30] [Server thread/ERROR]: [Shop++] Disabling the plugin...
+[19:42:30] [Server thread/INFO]: [ShopPlusPlus] Disabling ShopPlusPlus v2.0.0
+[19:42:30] [Server thread/INFO]: [Shop++] Plugin has been disabled.
+[19:42:30] [Server thread/INFO]: [ClearLag] Enabling ClearLag v3.2.2
+[19:42:30] [Server thread/INFO]: [ClearLag] Using version-adapter: LatestVersionAdapter
+[19:42:30] [Server thread/INFO]: [ClearLag] Loading modules...
+[19:42:30] [Server thread/WARN]: [ClearLag] Clearlag failed to use the internal TPS tracker during initialization. Reverted to estimation... (Index 3 out of bounds for length 3)
+[19:42:30] [Server thread/INFO]: [ClearLag] Modules enabed, loading config values
+[19:42:30] [Server thread/INFO]: [ClearLag] Modules have been loaded!
+[19:42:30] [Thread-14/WARN]: [ClearLag] Clearlag failed to check for updates - bukkit may be down
+[19:42:30] [Thread-14/WARN]: java.lang.ArrayIndexOutOfBoundsException: Index 3 out of bounds for length 3
+[19:42:30] [Server thread/INFO]: [ClearLag] Clearlag is now enabled!
+[19:42:30] [Thread-14/WARN]: 	at Clearlag.jar//me.minebuilders.clearlag.Util.getBukkitVersion(Util.java:105)
+[19:42:30] [Thread-14/WARN]: 	at Clearlag.jar//me.minebuilders.clearlag.BukkitUpdater.updateAvailable(BukkitUpdater.java:32)
+[19:42:30] [Thread-14/WARN]: 	at Clearlag.jar//me.minebuilders.clearlag.BukkitUpdater.run(BukkitUpdater.java:82)
+[19:42:30] [Thread-14/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[19:42:30] [Server thread/INFO]: [CustomEnchantments3] Enabling CustomEnchantments3 v1.2.0-lite-r.3
+[19:42:30] [Server thread/INFO]: [CustomEnchantments3] World Guard Implemented
+[19:42:30] [Server thread/INFO]: [CustomEnchantments3] World Guard Loaded
+[19:42:30] [Server thread/INFO]: [CustomEnchantments3] DataHolder Loaded
+[19:42:31] [Server thread/INFO]: [CustomEnchantments3] WARNING: EnableAuthorizationYML must be set to 'true' for security reason
+[19:42:31] [Server thread/INFO]: [CustomEnchantments3] ChatEvent Loaded (Overrides Game Chat)
+[19:42:31] [Server thread/INFO]: [CustomEnchantments3] LootingEvent (Plots generation) Loaded
+[19:42:31] [Server thread/INFO]: [CustomEnchantments3] Maximum setting EXP: 540000
+[19:42:31] [Server thread/INFO]: [CustomEnchantments3] Loaded 1 PlayerData
+[19:42:31] [Server thread/INFO]: [CustomEnchantments3] Config.yml is up to date
+[19:42:31] [Server thread/INFO]: [CustomEnchantments3] AutoRepairHandler Loaded
+[19:42:31] [Server thread/INFO]: [CustomEnchantments3] Loaded [32] LootItems from LootItem.yml
+[19:42:32] [Server thread/INFO]: [CustomEnchantments3] Loaded [5] LootPlots
+[19:42:32] [Server thread/INFO]: [CustomEnchantments3] Loaded Authorization.yml
+[19:42:32] [Server thread/INFO]: [SetSpawn] Enabling SetSpawn v2.3.5*
+[19:42:32] [Server thread/INFO]: [org.minecraftlist.setspawn.UpdateCheck] Checking for updates for setspawn on mclist.io
+[19:42:33] [Server thread/WARN]: [org.minecraftlist.setspawn.UpdateCheck] Failed to check update for setspawn
+[19:42:33] [Server thread/WARN]: java.io.FileNotFoundException: https://api.mclist.io/resource/setspawn
+[19:42:33] [Server thread/WARN]: 	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:2009)
+[19:42:33] [Server thread/WARN]: 	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1614)
+[19:42:33] [Server thread/WARN]: 	at java.base/java.net.URLConnection.getContent(URLConnection.java:769)
+[19:42:33] [Server thread/WARN]: 	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getContent(HttpsURLConnectionImpl.java:403)
+[19:42:33] [Server thread/WARN]: 	at setspawn-2.3.5-SNAPSHOT.jar//org.minecraftlist.setspawn.UpdateCheck.checkUpdate(UpdateCheck.java:34)
+[19:42:33] [Server thread/WARN]: 	at setspawn-2.3.5-SNAPSHOT.jar//org.minecraftlist.setspawn.SetSpawnPlugin.onEnable(SetSpawnPlugin.java:24)
+[19:42:33] [Server thread/WARN]: 	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:280)
+[19:42:33] [Server thread/WARN]: 	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:202)
+[19:42:33] [Server thread/WARN]: 	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109)
+[19:42:33] [Server thread/WARN]: 	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:520)
+[19:42:33] [Server thread/WARN]: 	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:653)
+[19:42:33] [Server thread/WARN]: 	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:608)
+[19:42:33] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.loadWorld0(MinecraftServer.java:741)
+[19:42:33] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.loadLevel(MinecraftServer.java:486)
+[19:42:33] [Server thread/WARN]: 	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:280)
+[19:42:33] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1161)
+[19:42:33] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:308)
+[19:42:33] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[19:42:33] [Server thread/INFO]: [SetSpawn] =-=-=-=-=-=-=-=-=-=-=-=
+[19:42:33] [Server thread/INFO]: [SetSpawn] Thanks for downloading SetSpawn
+[19:42:33] [Server thread/INFO]: [SetSpawn] Advertise your Minecraft server today at
+[19:42:33] [Server thread/INFO]: [SetSpawn] https://mclist.io
+[19:42:33] [Server thread/INFO]: [SetSpawn] =-=-=-=-=-=-=-=-=-=-=-=
+[19:42:33] [Server thread/INFO]: [EasyKits] Enabling EasyKits v2.3.7
+[19:42:33] [Server thread/WARN]: [EasyKits] Vault not found! Economy support disabled!
+[19:42:35] [Server thread/INFO]: [CommandNPC] Enabling CommandNPC v1.9.1*
+[19:42:35] [Server thread/INFO]: ---------------------{CommandNPC Error}---------------------
+[19:42:35] [Server thread/INFO]:                            Topic
+[19:42:35] [Server thread/INFO]:                    Required Dependencies
+[19:42:35] [Server thread/INFO]: 
+[19:42:35] [Server thread/INFO]:     Citizens 2 not found! commandnpc will now shut down. 
+[19:42:35] [Server thread/INFO]: 
+[19:42:35] [Server thread/INFO]:        Class: commandnpc   Method: onEnable() 
+[19:42:35] [Server thread/INFO]: 
+[19:42:35] [Server thread/INFO]: ---------------------{CommandNPC Error}---------------------
+[19:42:35] [Server thread/INFO]: [CommandNPC] Disabling CommandNPC v1.9.1
+[19:42:35] [Server thread/INFO]: [SuperVanish] Enabling SuperVanish v6.2.12
+[19:42:35] [Server thread/INFO]: [SuperVanish] Please install ProtocolLib to be able to use all SuperVanish features: https://www.spigotmc.org/resources/protocollib.1997/
+[19:42:35] [Server thread/WARN]: [SuperVanish] Unknown exception occurred!
+[19:42:35] [Server thread/WARN]: [SuperVanish] Please report this issue!
+[19:42:35] [Server thread/WARN]: [SuperVanish] Message: 
+[19:42:35] [Server thread/WARN]: [SuperVanish]   Index 3 out of bounds for length 3
+[19:42:35] [Server thread/WARN]: [SuperVanish] General information: 
+[19:42:35] [Server thread/WARN]: [SuperVanish]   ServerVersion: 1.21.5-113-ba7fb23 (MC: 1.21.5)
+[19:42:35] [Server thread/WARN]: [SuperVanish]   PluginVersion: 6.2.12
+[19:42:35] [Server thread/WARN]: [SuperVanish]   ServerPlugins: WorldEdit v7.3.14+7149-8bea01b, ViaVersion v5.3.2, WorldGuard v7.0.14+2339-43997ec, ViaBackwards v5.3.2, Citizens v2.0.13-SNAPSHOT (build 1130), LuckPerms v5.5.8, Multiverse-Core v5.0.2, SilkSpawners_v2 v2.3.2, EasyRanks v1.3.2, OpenAudioMc v6.10.11, ViaRewind v4.0.7, FakePlayersOnline v0.1.8, Shop v1.4.8, SetHomes v1.3.0, McMoney v1.2.1, SuperEnchants v3.1.9, Shopkeepers v2.23.8, ShopPlusPlus v2.0.0, CustomEnderChest v1.13.1, ClearLag v3.2.2, CustomEnchantments3 v1.2.0-lite-r.3, SetSpawn v2.3.5, EasyKits v2.3.7, CommandNPC v1.9.1, Sell v1.0.0, AutomaticBroadcast v1.9.2, AuctionHouse v3.7.1, NickSystem v1.11, SimpleTpa v2.3, ServerSigns v4.10.1, AntiXRay v1.9.0, AntiCheat v1.0, ImageMaps v1.0.10, EconomyShopGUI v6.13.3, UberEnchant v8.11.7, SimpleHubTeleport4 v4.1.1, gMoney v1.9.4, voicechat v2.5.26, MyCommand v5.7.5,
+[19:42:35] [Server thread/WARN]: [SuperVanish] Settings:
+[19:42:35] [Server thread/WARN]: [SuperVanish]   MsgsVersion: 6.2.12
+[19:42:35] [Server thread/WARN]: [SuperVanish]   Settings: ||InvisibilityFeatures.NightVisionEffect>true||InvisibilityFeatures.DisableDamage>true||InvisibilityFeatures.DisableHunger>true||InvisibilityFeatures.DisableMobTarget>true||InvisibilityFeatures.OpenChestsSilently>true||InvisibilityFeatures.DisablePressurePlates>true||InvisibilityFeatures.DisablePush>false||InvisibilityFeatures.DefaultPickUpItemsOption>false||InvisibilityFeatures.ModifyTablistPackets>true||InvisibilityFeatures.ModifyTabCompletePackets>true||InvisibilityFeatures.PreventSculkSensorActivation>true||InvisibilityFeatures.DisableDripLeaf>true||InvisibilityFeatures.Fly.Enable>true||InvisibilityFeatures.Fly.DisableOnReappear>true||VanishStateFeatures.AutoVanishOnJoin>false||VanishStateFeatures.ReappearOnWorldChange>false||VanishStateFeatures.ReappearOnQuit>false||VanishStateFeatures.CheckPermissionOnWorldChange>false||VanishStateFeatures.CheckPermissionOnQuit>false||VanishStateFeatures.CheckPermissionOnLogin>false||IndicationFeatures.LayeredPermissions.EnableSeePermission>true||IndicationFeatures.LayeredPermissions.LayeredSeeAndUsePermissions>false||IndicationFeatures.LayeredPermissions.MaxLevel>100||IndicationFeatures.MarkVanishedPlayersAsSpectators>true||MessageOptions.FakeJoinQuitMessages.BroadcastFakeQuitOnVanish>true||MessageOptions.FakeJoinQuitMessages.BroadcastFakeJoinOnReappear>true||MessageOptions.FakeJoinQuitMessages.AnnounceVanishReappearToAdmins>true||MessageOptions.FakeJoinQuitMessages.SendMessageOnlyToAdmins>false||MessageOptions.FakeJoinQuitMessages.SendMessageOnlyToUsers>false||MessageOptions.HideRealJoinQuitMessages>true||MessageOptions.ReappearOnQuitHideLeaveMsg>true||MessageOptions.AnnounceRealJoinQuitToAdmins>true||MessageOptions.AnnounceDeathToAdmins>true||MessageOptions.RemindVanishedOnJoin>true||MessageOptions.DisplayActionBar>true||RestrictiveOptions.PreventBlockBreaking>false||RestrictiveOptions.PreventBlockPlacing>false||RestrictiveOptions.PreventHittingEntities>false||ExternalInvisibility.ServerList.AdjustAmountOfOnlinePlayers>true||ExternalInvisibility.ServerList.AdjustListOfLoggedInPlayers>true||HookOptions.EnableEssentialsHook>true||HookOptions.EnableDynmapHook>true||HookOptions.DynmapSendJoinLeaveMessages>true||HookOptions.EnableTrailGUIHook>true||HookOptions.EnablePlaceholderAPIHook>true||HookOptions.EnableMVdWPlaceholderAPIHook>true||HookOptions.EnableCitizensHook>true||CompatibilityOptions.PlayerJoinEventPriority>HIGH||CompatibilityOptions.PlayerQuitEventPriority>HIGH||MiscellaneousOptions.UpdateChecker.Enable>true||MiscellaneousOptions.UpdateChecker.NotifyAdmins>true||ConfigVersion>6.2.12||
+[19:42:35] [Server thread/WARN]: [SuperVanish] StackTrace: 
+[19:42:35] [Server thread/WARN]: java.lang.ArrayIndexOutOfBoundsException: Index 3 out of bounds for length 3
+[19:42:35] [Server thread/WARN]: 	at SuperVanish-6.2.12.jar//de.myzelyam.supervanish.utils.VersionUtil.<init>(VersionUtil.java:12)
+[19:42:35] [Server thread/WARN]: 	at SuperVanish-6.2.12.jar//de.myzelyam.supervanish.SuperVanish.onEnable(SuperVanish.java:93)
+[19:42:35] [Server thread/WARN]: 	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:280)
+[19:42:35] [Server thread/WARN]: 	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:202)
+[19:42:35] [Server thread/WARN]: 	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109)
+[19:42:35] [Server thread/WARN]: 	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:520)
+[19:42:35] [Server thread/WARN]: 	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:653)
+[19:42:35] [Server thread/WARN]: 	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:608)
+[19:42:35] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.loadWorld0(MinecraftServer.java:741)
+[19:42:35] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.loadLevel(MinecraftServer.java:486)
+[19:42:35] [Server thread/WARN]: 	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:280)
+[19:42:35] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1161)
+[19:42:35] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:308)
+[19:42:35] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[19:42:35] [Server thread/WARN]: [SuperVanish] Please include this information
+[19:42:35] [Server thread/WARN]: [SuperVanish] if you report the issue.
+[19:42:35] [Server thread/INFO]: [Sell] Enabling Sell v1.0.0*
+[19:42:35] [Server thread/ERROR]: Error occurred while enabling Sell v1.0.0 (Is it up to date?)
+java.lang.NoClassDefFoundError: net/milkbowl/vault/economy/Economy
+	at Sell (1).jar/me.pandemiccraft.sell.Sell.setupEconomy(Sell.java:51) ~[Sell (1).jar:?]
+	at Sell (1).jar/me.pandemiccraft.sell.Sell.onEnable(Sell.java:25) ~[Sell (1).jar:?]
+	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:280) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:202) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:520) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:653) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:608) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.loadWorld0(MinecraftServer.java:741) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.loadLevel(MinecraftServer.java:486) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:280) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1161) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:308) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: java.lang.ClassNotFoundException: net.milkbowl.vault.economy.Economy
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:197) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:164) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[?:?]
+	... 14 more
+[19:42:35] [Server thread/INFO]: [Sell] Disabling Sell v1.0.0
+[19:42:35] [Server thread/INFO]: [AutomaticBroadcast] Enabling AutomaticBroadcast v1.9.2
+[19:42:35] [Server thread/INFO]:    _____  _____
+[19:42:35] [Server thread/INFO]:   |  _  || __  |  AutomaticBroadcast
+[19:42:35] [Server thread/INFO]:   |     || __ -|    Version 1.9.2
+[19:42:35] [Server thread/INFO]:   |__|__||_____|      by Pandaaa
+[19:42:35] [Server thread/INFO]: 
+[19:42:35] [Server thread/INFO]: [AuctionHouse] Enabling AuctionHouse v3.7.1
+[19:42:35] [Server thread/INFO]: [AuctionHouse] Found locale file en_us.json
+[19:42:35] [Server thread/WARN]: [AuctionHouse] A backup of the database has been saved with .backup extension.
+[19:42:35] [Server thread/INFO]: [AuctionHouse] Using NMS version craftbukkit
+[19:42:35] [Server thread/ERROR]: [AuctionHouse] Error! This plugin only supports Spigot-API 1.20.4-R0.1-SNAPSHOT!
+[19:42:35] [Server thread/ERROR]: [AuctionHouse] Plugin will be disabled!
+[19:42:35] [Server thread/INFO]: [AuctionHouse] Disabling AuctionHouse v3.7.1
+[19:42:35] [Server thread/INFO]: [AuctionHouse] Saving auctions data
+[19:42:35] [Server thread/INFO]: [NickSystem] Enabling NickSystem v1.11*
+[19:42:35] [Server thread/INFO]: [Nick] v1.11 by FunCodingTeam
+[19:42:35] [Server thread/INFO]: [SimpleTpa] Enabling SimpleTpa v2.3
+[19:42:35] [Server thread/INFO]: [SimpleTpa] [SimpleTpa] Plugin enabled
+[19:42:35] [Server thread/INFO]: [SimpleTpa] [SimpleTpa] Configuration file has been setup
+[19:42:35] [Server thread/INFO]: [ServerSigns] Enabling ServerSigns v4.10.1
+[19:42:36] [Server thread/INFO]: [ServerSigns] Unable to load Vault dependency - certain economy and permission features will be disabled
+[19:42:36] [Server thread/INFO]: [ServerSigns] Please download Vault at http://dev.bukkit.org/server-mods/vault/ for Economy and "Permission grant" support.
+[19:42:36] [Server thread/INFO]: [ServerSigns] Unable to load PlaceholderAPI dependency - placeholder features will be disabled
+[19:42:36] [Server thread/INFO]: [ServerSigns] You can download PlaceholderAPI at https://www.spigotmc.org/resources/placeholderapi.6245/
+[19:42:36] [Server thread/INFO]: [ServerSigns] Version 4.10.1 is now enabled.
+[19:42:36] [Server thread/INFO]: [AntiXRay] Enabling AntiXRay v1.9.0
+[19:42:37] [Server thread/INFO]: [AntiCheat] Enabling AntiCheat v1.0*
+[19:42:37] [Server thread/INFO]: [ImageMaps] Enabling ImageMaps v1.0.10
+[19:42:37] [Server thread/INFO]: [EconomyShopGUI] Enabling EconomyShopGUI v6.13.3
+[19:42:38] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Using lang-en.yml as language file.
+[19:42:38] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Completed loading 16 section configs from /sections/
+[19:42:38] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Completed loading 16 shop configs from /shops/
+[19:42:38] [Server thread/INFO]: [EconomyShopGUI] [INFO]: Updating Shop settings...
+[19:42:38] [Server thread/INFO]: [EconomyShopGUI] [WARN]: Failed to load default economy provider with reason 'Could not find Vault', trying to automatically find supported economy provider
+[19:42:38] [Server thread/INFO]: [EconomyShopGUI] [WARN]: ===================================================
+[19:42:38] [Server thread/INFO]: [EconomyShopGUI] [WARN]:  
+[19:42:38] [Server thread/INFO]: [EconomyShopGUI] [WARN]: Failed to automatically load an available economy provider, this plugin requires one, disabling...
+[19:42:38] [Server thread/INFO]: [EconomyShopGUI] [WARN]: See a list of available economy providers on our wiki here: https://wiki.gpplugins.com/economyshopgui/file-configuration/config.yml#economy-provider
+[19:42:38] [Server thread/INFO]: [EconomyShopGUI] [WARN]:  
+[19:42:38] [Server thread/INFO]: [EconomyShopGUI] [WARN]: ===================================================
+[19:42:38] [Server thread/INFO]: [EconomyShopGUI] Disabling EconomyShopGUI v6.13.3
+[19:42:38] [Server thread/INFO]: [UberEnchant] Enabling UberEnchant v8.11.7
+[19:42:38] [Server thread/WARN]: [UberEnchant] Vault/Economy plugin not found, commands will work only for those with permissions!
+[19:42:38] [Server thread/INFO]: [SimpleHubTeleport4] Enabling SimpleHubTeleport4 v4.1.1*
+[19:42:38] [Server thread/WARN]: java.io.IOException: No such file or directory
+[19:42:38] [Server thread/WARN]: 	at java.base/java.io.UnixFileSystem.createFileExclusively0(Native Method)
+[19:42:38] [Server thread/WARN]: 	at java.base/java.io.UnixFileSystem.createFileExclusively(UnixFileSystem.java:258)
+[19:42:38] [Server thread/WARN]: 	at java.base/java.io.File.createNewFile(File.java:1045)
+[19:42:38] [Server thread/WARN]: 	at SHT4.jar//me.nizar.hubspawn.Main.onEnable(Main.java:56)
+[19:42:38] [Server thread/WARN]: 	at org.bukkit.plugin.java.JavaPlugin.setEnabled(JavaPlugin.java:280)
+[19:42:38] [Server thread/WARN]: 	at io.papermc.paper.plugin.manager.PaperPluginInstanceManager.enablePlugin(PaperPluginInstanceManager.java:202)
+[19:42:38] [Server thread/WARN]: 	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.enablePlugin(PaperPluginManagerImpl.java:109)
+[19:42:38] [Server thread/WARN]: 	at org.bukkit.plugin.SimplePluginManager.enablePlugin(SimplePluginManager.java:520)
+[19:42:38] [Server thread/WARN]: 	at org.bukkit.craftbukkit.CraftServer.enablePlugin(CraftServer.java:653)
+[19:42:38] [Server thread/WARN]: 	at org.bukkit.craftbukkit.CraftServer.enablePlugins(CraftServer.java:608)
+[19:42:38] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.loadWorld0(MinecraftServer.java:741)
+[19:42:38] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.loadLevel(MinecraftServer.java:486)
+[19:42:38] [Server thread/WARN]: 	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:280)
+[19:42:38] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1161)
+[19:42:38] [Server thread/WARN]: 	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:308)
+[19:42:38] [Server thread/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[19:42:38] [Server thread/INFO]: [SimpleHubTeleport4] [STDOUT] [SimpleHubTeleport 4] Enabled
+[19:42:38] [Server thread/WARN]: Nag author(s): '[NizarZa123]' of 'SimpleHubTeleport4 v4.1.1' about their usage of System.out/err.print. Please use your plugin's logger instead (JavaPlugin#getLogger).
+[19:42:38] [Server thread/INFO]: [voicechat] Enabling voicechat v2.5.26
+[19:42:38] [Server thread/INFO]: [voicechat] Initializing compatibility for Bukkit version 1.21.5-R0.1
+[19:42:38] [Server thread/ERROR]: [voicechat] Incompatible Bukkit version: 1.21.5-R0.1
+[19:42:38] [Server thread/ERROR]: [voicechat] Disabling Simple Voice Chat
+[19:42:38] [Server thread/INFO]: [voicechat] Disabling voicechat v2.5.26
+[19:42:38] [Server thread/INFO]: [MyCommand] Enabling MyCommand v5.7.5
+[19:42:38] [Server thread/INFO]: *-=-=-=-=-=-=-=-=-* MyCommand v.5.7.5*-=-=-=-=-=-=-=-=-=-*
+[19:42:38] [Server thread/INFO]: | Vault plugin not found. Using BukkitPermissions
+[19:42:38] [Server thread/INFO]: | No Economy support without Vault!
+[19:42:39] [Server thread/INFO]: | Command file(s) found : 1
+[19:42:39] [Server thread/INFO]: | Config : Ready.
+[19:42:39] [Server thread/INFO]: | PlaceholderAPI: Not Found
+[19:42:39] [Server thread/INFO]: | Custom commands loaded : 44
+[19:42:39] [Server thread/INFO]: | You're running the latest version of MyCommand.
+[19:42:39] [Server thread/INFO]: |          by emmerrei a.k.a. ivanfromitaly.           
+[19:42:39] [Server thread/INFO]: *-=-=-=-=-=-=-=-=-=-*   Done!   *-=-=-=-=-=-=-=-=-=-=-*
+[19:42:40] [Server thread/INFO]: [spark] Starting background profiler...
+[19:42:41] [Server thread/INFO]: Done preparing level "world" (36.649s)
+[19:42:41] [Server thread/INFO]: Running delayed init tasks
+[19:42:42] [Craft Scheduler Thread - 6 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
+[19:42:42] [Craft Scheduler Thread - 7 - SetSpawn/INFO]: [org.minecraftlist.setspawn.UpdateCheck] Checking for updates for setspawn on mclist.io
+[19:42:42] [Craft Scheduler Thread - 8 - ServerSigns/INFO]: [Metrics] Connection refused
+[19:42:42] [Craft Scheduler Thread - 7 - SetSpawn/WARN]: [org.minecraftlist.setspawn.UpdateCheck] Failed to check update for setspawn
+[19:42:42] [Craft Scheduler Thread - 7 - SetSpawn/WARN]: java.io.FileNotFoundException: https://api.mclist.io/resource/setspawn
+[19:42:42] [Craft Scheduler Thread - 7 - SetSpawn/WARN]: 	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream0(HttpURLConnection.java:2009)
+[19:42:42] [Craft Scheduler Thread - 7 - SetSpawn/WARN]: 	at java.base/sun.net.www.protocol.http.HttpURLConnection.getInputStream(HttpURLConnection.java:1614)
+[19:42:42] [Craft Scheduler Thread - 7 - SetSpawn/WARN]: 	at java.base/java.net.URLConnection.getContent(URLConnection.java:769)
+[19:42:42] [Craft Scheduler Thread - 7 - SetSpawn/WARN]: 	at java.base/sun.net.www.protocol.https.HttpsURLConnectionImpl.getContent(HttpsURLConnectionImpl.java:403)
+[19:42:42] [Craft Scheduler Thread - 7 - SetSpawn/WARN]: 	at setspawn-2.3.5-SNAPSHOT.jar//org.minecraftlist.setspawn.UpdateCheck.checkUpdate(UpdateCheck.java:34)
+[19:42:42] [Craft Scheduler Thread - 7 - SetSpawn/WARN]: 	at setspawn-2.3.5-SNAPSHOT.jar//org.minecraftlist.setspawn.SetSpawnPlugin.lambda$onEnable$0(SetSpawnPlugin.java:51)
+[19:42:42] [Craft Scheduler Thread - 7 - SetSpawn/WARN]: 	at org.bukkit.craftbukkit.scheduler.CraftTask.run(CraftTask.java:78)
+[19:42:42] [Craft Scheduler Thread - 7 - SetSpawn/WARN]: 	at org.bukkit.craftbukkit.scheduler.CraftAsyncTask.run(CraftAsyncTask.java:57)
+[19:42:42] [Craft Scheduler Thread - 7 - SetSpawn/WARN]: 	at com.destroystokyo.paper.ServerSchedulerReportingWrapper.run(ServerSchedulerReportingWrapper.java:22)
+[19:42:42] [Craft Scheduler Thread - 7 - SetSpawn/WARN]: 	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+[19:42:42] [Craft Scheduler Thread - 7 - SetSpawn/WARN]: 	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+[19:42:42] [Craft Scheduler Thread - 7 - SetSpawn/WARN]: 	at java.base/java.lang.Thread.run(Thread.java:1583)
+[19:42:43] [Server thread/WARN]: [ViaVersion] There is a newer plugin version available: 5.4.1, you're on: 5.3.2
+[19:42:43] [Server thread/INFO]: Done (130.289s)! For help, type "help"
+[19:42:44] [Server thread/INFO]: [OpenAudioMc] [info] Initializing account details
+[19:42:45] [Server thread/INFO]: [OpenAudioMc] [info] The server is empty! ignoring voice chat.
+[19:42:46] [Server thread/INFO]: [UberEnchant] Found: 0 Registered UberEnchantments.
+[19:42:46] [Server thread/INFO]: [UberEnchant] Loaded: 0 UberEnchantments.
+[19:42:46] [Server thread/INFO]: [UberEnchant] Custom enchantment table mechanics are enabled
+[19:42:46] [Server thread/INFO]: [UberEnchant] Custom anvil mechanics are enabled
+[19:42:47] [Craft Scheduler Thread - 8 - CustomEnchantments3/INFO]: [CustomEnchantments3] Custom Enchants 3 - is outdated
+Check for updated version here: https://www.spigotmc.org/resources/102275/
+[19:42:47] [Craft Scheduler Thread - 8 - CustomEnchantments3/INFO]: [CustomEnchantments3] 
+-----------------------------------------------------------------------------
+
+    ██████╗██╗   ██╗███████╗████████╗ ██████╗ ███╗   ███╗                       
+   ██╔════╝██║   ██║██╔════╝╚══██╔══╝██╔═══██╗████╗ ████║                       
+   ██║     ██║   ██║███████╗   ██║   ██║   ██║██╔████╔██║                       
+   ██║     ██║   ██║╚════██║   ██║   ██║   ██║██║╚██╔╝██║                       
+   ╚██████╗╚██████╔╝███████║   ██║   ╚██████╔╝██║ ╚═╝ ██║                       
+    ╚═════╝ ╚═════╝ ╚══════╝   ╚═╝    ╚═════╝ ╚═╝     ╚═╝                       
+                                                                                                                          
+    ███████╗███╗   ██╗ ██████╗██╗  ██╗ █████╗ ███╗   ██╗████████╗███████╗██████╗ 
+    ██╔════╝████╗  ██║██╔════╝██║  ██║██╔══██╗████╗  ██║╚══██╔══╝██╔════╝╚════██╗
+    █████╗  ██╔██╗ ██║██║     ███████║███████║██╔██╗ ██║   ██║   ███████╗ █████╔╝
+    ██╔══╝  ██║╚██╗██║██║     ██╔══██║██╔══██║██║╚██╗██║   ██║   ╚════██║ ╚═══██╗
+    ███████╗██║ ╚████║╚██████╗██║  ██║██║  ██║██║ ╚████║   ██║   ███████║██████╔╝
+    ╚══════╝╚═╝  ╚═══╝ ╚═════╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝   ╚══════╝╚═════╝ 
+              By: JayMar921
+	      Current Version: 1.2.0-lite-r.3
+	      Update Version: 1.2.0-r.3
+	      License: FREE TRIAL
+-----------------------------------------------------------------------------
+
+[19:42:49] [Server thread/INFO]: [CustomEnchantments3] WARNING: CustomEnchantsWorld from config.yml doesn't have a match with any worlds in the server!
+[19:42:49] [Server thread/INFO]: [CustomEnchantments3] WARNING: Custom Enchantments 3 will take effect on every worlds in the server
+[19:42:49] [Server thread/INFO]: [CustomEnchantments3] WARNING: If you wish to only allow CE3 on a specific world
+[19:42:49] [Server thread/INFO]: [CustomEnchantments3] WARNING: Please modify the CustomEnchantsWorld: []  in the config.yml
+[19:42:49] [Server thread/INFO]: [CustomEnchantments3] WARNING: THIS IS A WARNING! NOT AN ERROR -- DO NOT REPORT --
+[19:43:50] [User Authenticator #0/INFO]: UUID of player demon___22222222 is 0ca217a8-b856-31f3-8997-5a2a34a20253
+[19:43:50] [Server thread/ERROR]: Could not pass event PlayerLoginEvent to NickSystem v1.11
+java.lang.NoClassDefFoundError: org/bukkit/craftbukkit/v1_8_R3/entity/CraftPlayer
+	at NickSystem.jar/de.fct.NickSystem.Events.onlogin(Events.java:30) ~[NickSystem.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at net.minecraft.server.players.PlayerList.canPlayerLogin(PlayerList.java:670) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.network.ServerLoginPacketListenerImpl.verifyLoginAndFinishConnectionSetup(ServerLoginPacketListenerImpl.java:227) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.network.ServerLoginPacketListenerImpl.tick(ServerLoginPacketListenerImpl.java:114) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.network.Connection.tick(Connection.java:607) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.network.ServerConnectionListener.tick(ServerConnectionListener.java:256) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.tickConnection(MinecraftServer.java:1760) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.dedicated.DedicatedServer.tickConnection(DedicatedServer.java:385) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1736) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1527) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1249) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:308) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: java.lang.ClassNotFoundException: org.bukkit.craftbukkit.v1_8_R3.entity.CraftPlayer
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:197) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:164) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[?:?]
+	... 18 more
+[19:43:50] [Netty Epoll Server IO #1/WARN]: [ViaVersion] (1.17->1.16.4) Increased world height is NOT SUPPORTED for 1.16 players and below. They will see a void below y 0 and above 256. You can enable the `bedrock-at-y-0` config option to replace the air with a bedrock layer.
+[19:43:51] [Netty Epoll Server IO #1/WARN]: [ViaVersion] (1.13->1.12.2) Ignoring plugin channel in serverbound REGISTER: EAG|Voice-1.8
+[19:43:51] [Netty Epoll Server IO #1/WARN]: [ViaVersion] (1.13->1.12.2) Ignoring plugin channel in serverbound REGISTER: EAG|1.8-Ready
+[19:43:51] [Netty Epoll Server IO #1/WARN]: [ViaVersion] (1.13->1.12.2) Ignoring plugin channel in serverbound REGISTER: EAG|1.8-Voice-RPC
+[19:43:51] [Netty Epoll Server IO #1/WARN]: [ViaVersion] (1.13->1.12.2) Ignoring plugin channel in serverbound REGISTER: EAG|1.8-RPC
+[19:43:51] [Netty Epoll Server IO #1/WARN]: [ViaVersion] (1.13->1.12.2) Ignoring plugin channel in serverbound REGISTER: EAG|1.8
+[19:43:51] [Netty Epoll Server IO #1/WARN]: [ViaVersion] (1.13->1.12.2) Ignoring plugin channel in serverbound REGISTER: EAG|Skins-1.8
+[19:43:51] [Netty Epoll Server IO #1/WARN]: [ViaVersion] (1.13->1.12.2) Ignoring plugin channel in serverbound REGISTER: EAG|UpdateCert-1.8
+[19:43:51] [Netty Epoll Server IO #1/WARN]: [ViaVersion] (1.13->1.12.2) Ignoring plugin channel in serverbound REGISTER: EAG|FNAWSEn-1.8
+[19:43:51] [Netty Epoll Server IO #1/WARN]: [ViaVersion] (1.13->1.12.2) Ignoring plugin channel in serverbound REGISTER: EAG|Capes-1.8
+[19:43:51] [Server thread/ERROR]: Could not pass event PlayerJoinEvent to NickSystem v1.11
+java.lang.NoClassDefFoundError: org/bukkit/craftbukkit/libs/jline/internal/InputStreamReader
+	at NickSystem.jar/de.fct.NickSystem.Events.onjoin(Events.java:43) ~[NickSystem.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at net.minecraft.server.players.PlayerList.placeNewPlayer(PlayerList.java:331) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.network.ServerConfigurationPacketListenerImpl.handleConfigurationFinished(ServerConfigurationPacketListenerImpl.java:163) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.network.protocol.configuration.ServerboundFinishConfigurationPacket.handle(ServerboundFinishConfigurationPacket.java:22) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.network.protocol.configuration.ServerboundFinishConfigurationPacket.handle(ServerboundFinishConfigurationPacket.java:8) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.network.protocol.PacketUtils.lambda$ensureRunningOnSameThread$0(PacketUtils.java:29) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.TickTask.run(TickTask.java:18) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:155) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:24) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:1446) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:175) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:129) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.pollTaskInternal(MinecraftServer.java:1426) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1420) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:139) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.managedBlock(MinecraftServer.java:1377) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(MinecraftServer.java:1385) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1262) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:308) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: java.lang.ClassNotFoundException: org.bukkit.craftbukkit.libs.jline.internal.InputStreamReader
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:197) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:164) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[?:?]
+	... 25 more
+[19:43:51] [Server thread/ERROR]: Could not pass event PlayerJoinEvent to SimpleHubTeleport4 v4.1.1
+java.lang.IllegalArgumentException: location
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.craftbukkit.entity.CraftPlayer.teleport(CraftPlayer.java:1429) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.craftbukkit.entity.CraftPlayer.teleport(CraftPlayer.java:1382) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.craftbukkit.entity.CraftEntity.teleport(CraftEntity.java:272) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at SHT4.jar/me.nizar.hubspawn.PlayerCommands.onJoin(PlayerCommands.java:258) ~[SHT4.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at net.minecraft.server.players.PlayerList.placeNewPlayer(PlayerList.java:331) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.network.ServerConfigurationPacketListenerImpl.handleConfigurationFinished(ServerConfigurationPacketListenerImpl.java:163) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.network.protocol.configuration.ServerboundFinishConfigurationPacket.handle(ServerboundFinishConfigurationPacket.java:22) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.network.protocol.configuration.ServerboundFinishConfigurationPacket.handle(ServerboundFinishConfigurationPacket.java:8) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.network.protocol.PacketUtils.lambda$ensureRunningOnSameThread$0(PacketUtils.java:29) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.TickTask.run(TickTask.java:18) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:155) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:24) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:1446) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:175) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:129) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.pollTaskInternal(MinecraftServer.java:1426) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1420) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:139) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.managedBlock(MinecraftServer.java:1377) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(MinecraftServer.java:1385) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1262) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:308) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[19:43:51] [Server thread/INFO]: Owner: demon___22222222 joined the game
+[19:43:51] [Server thread/INFO]: demon___22222222[/127.0.0.1:41932] logged in with entity id 22 at ([world]-1104.1110008232888, 165.61813798160694, -730.3715315955513)
+[19:43:53] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2555ms or 51 ticks behind
+[19:44:23] [Server thread/INFO]: demon___22222222 lost connection: Disconnected
+[19:44:23] [Server thread/ERROR]: Could not pass event PlayerQuitEvent to NickSystem v1.11
+java.lang.NoClassDefFoundError: net/minecraft/server/v1_8_R3/Packet
+	at NickSystem.jar/de.fct.NickSystem.Events.onquit(Events.java:134) ~[NickSystem.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at net.minecraft.server.players.PlayerList.remove(PlayerList.java:517) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.players.PlayerList.remove(PlayerList.java:504) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.removePlayerFromWorld(ServerGamePacketListenerImpl.java:2159) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.onDisconnect(ServerGamePacketListenerImpl.java:2138) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.onDisconnect(ServerGamePacketListenerImpl.java:2124) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.network.Connection.handleDisconnection(Connection.java:866) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.network.ServerConnectionListener.tick(ServerConnectionListener.java:270) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.tickConnection(MinecraftServer.java:1760) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.dedicated.DedicatedServer.tickConnection(DedicatedServer.java:385) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1736) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1527) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1249) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:308) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: java.lang.ClassNotFoundException: net.minecraft.server.v1_8_R3.Packet
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:197) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:164) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[?:?]
+	... 20 more
+[19:44:23] [Server thread/INFO]: Owner: demon___22222222 left the game
+[19:45:33] [User Authenticator #1/INFO]: UUID of player demon___22222222 is 0ca217a8-b856-31f3-8997-5a2a34a20253
+[19:45:33] [Server thread/ERROR]: Could not pass event PlayerLoginEvent to NickSystem v1.11
+java.lang.NoClassDefFoundError: org/bukkit/craftbukkit/v1_8_R3/entity/CraftPlayer
+	at NickSystem.jar/de.fct.NickSystem.Events.onlogin(Events.java:30) ~[NickSystem.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at net.minecraft.server.players.PlayerList.canPlayerLogin(PlayerList.java:670) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.network.ServerLoginPacketListenerImpl.verifyLoginAndFinishConnectionSetup(ServerLoginPacketListenerImpl.java:227) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.network.ServerLoginPacketListenerImpl.tick(ServerLoginPacketListenerImpl.java:114) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.network.Connection.tick(Connection.java:607) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.network.ServerConnectionListener.tick(ServerConnectionListener.java:256) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.tickConnection(MinecraftServer.java:1760) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.dedicated.DedicatedServer.tickConnection(DedicatedServer.java:385) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1736) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1527) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1249) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:308) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: java.lang.ClassNotFoundException: org.bukkit.craftbukkit.v1_8_R3.entity.CraftPlayer
+	... 18 more
+[19:45:34] [Netty Epoll Server IO #2/WARN]: [ViaVersion] (1.13->1.12.2) Ignoring plugin channel in serverbound REGISTER: EAG|Voice-1.8
+[19:45:34] [Netty Epoll Server IO #2/WARN]: [ViaVersion] (1.13->1.12.2) Ignoring plugin channel in serverbound REGISTER: EAG|1.8-Ready
+[19:45:34] [Netty Epoll Server IO #2/WARN]: [ViaVersion] (1.13->1.12.2) Ignoring plugin channel in serverbound REGISTER: EAG|1.8-Voice-RPC
+[19:45:34] [Netty Epoll Server IO #2/WARN]: [ViaVersion] (1.13->1.12.2) Ignoring plugin channel in serverbound REGISTER: EAG|1.8-RPC
+[19:45:34] [Netty Epoll Server IO #2/WARN]: [ViaVersion] (1.13->1.12.2) Ignoring plugin channel in serverbound REGISTER: EAG|1.8
+[19:45:34] [Netty Epoll Server IO #2/WARN]: [ViaVersion] (1.13->1.12.2) Ignoring plugin channel in serverbound REGISTER: EAG|Skins-1.8
+[19:45:34] [Netty Epoll Server IO #2/WARN]: [ViaVersion] (1.13->1.12.2) Ignoring plugin channel in serverbound REGISTER: EAG|UpdateCert-1.8
+[19:45:34] [Netty Epoll Server IO #2/WARN]: [ViaVersion] (1.13->1.12.2) Ignoring plugin channel in serverbound REGISTER: EAG|FNAWSEn-1.8
+[19:45:34] [Netty Epoll Server IO #2/WARN]: [ViaVersion] (1.13->1.12.2) Ignoring plugin channel in serverbound REGISTER: EAG|Capes-1.8
+[19:45:34] [Server thread/ERROR]: Could not pass event PlayerJoinEvent to NickSystem v1.11
+java.lang.NoClassDefFoundError: org/bukkit/craftbukkit/libs/jline/internal/InputStreamReader
+	at NickSystem.jar/de.fct.NickSystem.Events.onjoin(Events.java:43) ~[NickSystem.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at net.minecraft.server.players.PlayerList.placeNewPlayer(PlayerList.java:331) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.network.ServerConfigurationPacketListenerImpl.handleConfigurationFinished(ServerConfigurationPacketListenerImpl.java:163) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.network.protocol.configuration.ServerboundFinishConfigurationPacket.handle(ServerboundFinishConfigurationPacket.java:22) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.network.protocol.configuration.ServerboundFinishConfigurationPacket.handle(ServerboundFinishConfigurationPacket.java:8) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.network.protocol.PacketUtils.lambda$ensureRunningOnSameThread$0(PacketUtils.java:29) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.TickTask.run(TickTask.java:18) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:155) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:24) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:1446) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:175) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:129) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.pollTaskInternal(MinecraftServer.java:1426) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1420) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:139) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.managedBlock(MinecraftServer.java:1377) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(MinecraftServer.java:1385) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1262) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:308) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: java.lang.ClassNotFoundException: org.bukkit.craftbukkit.libs.jline.internal.InputStreamReader
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:197) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:164) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[?:?]
+	... 25 more
+[19:45:34] [Server thread/ERROR]: Could not pass event PlayerJoinEvent to SimpleHubTeleport4 v4.1.1
+java.lang.IllegalArgumentException: location
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.craftbukkit.entity.CraftPlayer.teleport(CraftPlayer.java:1429) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.craftbukkit.entity.CraftPlayer.teleport(CraftPlayer.java:1382) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.craftbukkit.entity.CraftEntity.teleport(CraftEntity.java:272) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at SHT4.jar/me.nizar.hubspawn.PlayerCommands.onJoin(PlayerCommands.java:258) ~[SHT4.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at net.minecraft.server.players.PlayerList.placeNewPlayer(PlayerList.java:331) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.network.ServerConfigurationPacketListenerImpl.handleConfigurationFinished(ServerConfigurationPacketListenerImpl.java:163) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.network.protocol.configuration.ServerboundFinishConfigurationPacket.handle(ServerboundFinishConfigurationPacket.java:22) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.network.protocol.configuration.ServerboundFinishConfigurationPacket.handle(ServerboundFinishConfigurationPacket.java:8) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.network.protocol.PacketUtils.lambda$ensureRunningOnSameThread$0(PacketUtils.java:29) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.TickTask.run(TickTask.java:18) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.util.thread.BlockableEventLoop.doRunTask(BlockableEventLoop.java:155) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.util.thread.ReentrantBlockableEventLoop.doRunTask(ReentrantBlockableEventLoop.java:24) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:1446) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.doRunTask(MinecraftServer.java:175) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.util.thread.BlockableEventLoop.pollTask(BlockableEventLoop.java:129) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.pollTaskInternal(MinecraftServer.java:1426) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1420) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.util.thread.BlockableEventLoop.managedBlock(BlockableEventLoop.java:139) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.managedBlock(MinecraftServer.java:1377) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.waitUntilNextTick(MinecraftServer.java:1385) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1262) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:308) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[19:45:34] [Server thread/INFO]: Owner: demon___22222222 joined the game
+[19:45:34] [Server thread/INFO]: demon___22222222[/127.0.0.1:41758] logged in with entity id 344 at ([world]-1104.3549031123614, 159.0, -742.4146422436921)
+[19:45:47] [Server thread/INFO]: demon___22222222 issued server command: /weather clear
+[19:45:47] [Server thread/INFO]: [Owner: demon___22222222: Set the weather to clear]
+[19:46:42] [Server thread/INFO]: demon___22222222 lost connection: Disconnected
+[19:46:42] [Server thread/ERROR]: Could not pass event PlayerQuitEvent to NickSystem v1.11
+java.lang.NoClassDefFoundError: net/minecraft/server/v1_8_R3/Packet
+	at NickSystem.jar/de.fct.NickSystem.Events.onquit(Events.java:134) ~[NickSystem.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at net.minecraft.server.players.PlayerList.remove(PlayerList.java:517) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.players.PlayerList.remove(PlayerList.java:504) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.removePlayerFromWorld(ServerGamePacketListenerImpl.java:2159) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.onDisconnect(ServerGamePacketListenerImpl.java:2138) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.onDisconnect(ServerGamePacketListenerImpl.java:2124) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.network.Connection.handleDisconnection(Connection.java:866) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.network.ServerConnectionListener.tick(ServerConnectionListener.java:270) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.tickConnection(MinecraftServer.java:1760) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.dedicated.DedicatedServer.tickConnection(DedicatedServer.java:385) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1736) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:1527) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1249) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:308) ~[paper-1.21.5.jar:1.21.5-113-ba7fb23]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+Caused by: java.lang.ClassNotFoundException: net.minecraft.server.v1_8_R3.Packet
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:197) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:164) ~[paper-api-1.21.5-R0.1-SNAPSHOT.jar:?]
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526) ~[?:?]
+	... 20 more
+[19:46:42] [Server thread/INFO]: Owner: demon___22222222 left the game
+[19:52:44] [Craft Scheduler Thread - 16 - ServerSigns/INFO]: [Metrics] Connection refused
+[20:02:44] [Craft Scheduler Thread - 12 - ServerSigns/INFO]: [Metrics] Connection refused
+[20:12:44] [Craft Scheduler Thread - 21 - ServerSigns/INFO]: [Metrics] Connection refused
+[20:22:44] [Craft Scheduler Thread - 23 - ServerSigns/INFO]: [Metrics] Connection refused
+[20:32:44] [Craft Scheduler Thread - 25 - ServerSigns/INFO]: [Metrics] Connection refused

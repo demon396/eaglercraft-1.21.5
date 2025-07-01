@@ -1,0 +1,16 @@
+messages:
+    error-wait-between-requests: "&c[SimpleTpa] &7You have to wait between a request and another"
+    error-specify-player: "&c[SimpleTpa] &7You have to specify a player"
+    error-player-offline: "&c[SimpleTpa] &7The specified player doesn't exists or is offline"
+    error-request-to-yourself: "&c[SimpleTpa] &7You cannot send a request to yourself"
+    error-request-already-sent: "&c[SimpleTpa] &7You already sent a request to the specified player"
+    error-no-requests: "&c[SimpleTpa] &7You have no requests"
+    error-target-already-has-request: "&c[SimpleTpa] &e%target% &7has a pending request"
+    tpa-request-sent: "&9[SimpleTpa] &7You sent a tpa request to &e%target%"
+    tpa-request-received: "&9[SimpleTpa] &e%sender% &7sent you a tpa request\n&9[SimpleTpa] &7Type &a/tpaccept &7to accept or &c/tpdeny &7to deny"
+    tpa-request-accepted-target: "&9[SimpleTpa] &7You accepted the request from &e%sender%"
+    tpa-request-accepted-sender: "&9[SimpleTpa] &e%target% &7accepted your request"
+    tpa-request-denied-target: "&c[SimpleTpa] &7You denied the request from &e%sender%"
+    tpa-request-denied-sender: "&c[SimpleTpa] &e%target% &7denied your request"
+
+cooldown-in-seconds: 20

@@ -1,0 +1,50 @@
+storageVersion: 1
+maps:
+  0:
+    ==: ImageMaps.Map
+    image: shrek
+    x: 0
+    y: 0
+    scale: 1.0
+  1:
+    ==: ImageMaps.Map
+    image: shrek
+    x: 0
+    y: 1
+    scale: 1.0
+  2:
+    ==: ImageMaps.Map
+    image: shrek
+    x: 1
+    y: 0
+    scale: 1.0
+  3:
+    ==: ImageMaps.Map
+    image: shrek
+    x: 1
+    y: 1
+    scale: 1.0
+  4:
+    ==: ImageMaps.Map
+    image: shrek
+    x: 2
+    y: 0
+    scale: 1.0
+  5:
+    ==: ImageMaps.Map
+    image: shrek
+    x: 2
+    y: 1
+    scale: 1.0
+  6:
+    ==: ImageMaps.Map
+    image: shrek
+    x: 3
+    y: 0
+    scale: 1.0
+  7:
+    ==: ImageMaps.Map
+    image: shrek
+    x: 3
+    y: 1
+    scale: 1.0

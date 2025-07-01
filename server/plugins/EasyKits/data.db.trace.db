@@ -1,0 +1,21 @@
+2025-07-01 00:09:49 database: could not close the database
+java.lang.IllegalStateException: The plugin classloader for EasyKits has thrown a zip file error.
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:217)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:593)
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass0(PluginClassLoader.java:169)
+	at org.bukkit.plugin.java.PluginClassLoader.loadClass(PluginClassLoader.java:164)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:526)
+	at easykits-2.3.7.jar//org.trentech.easykits.h2.mvstore.MVMap.entrySet(MVMap.java:793)
+	at easykits-2.3.7.jar//org.trentech.easykits.h2.mvstore.db.LobStorageMap.removeAllForTable(LobStorageMap.java:302)
+	at easykits-2.3.7.jar//org.trentech.easykits.h2.engine.Database.removeOrphanedLobs(Database.java:1489)
+	at easykits-2.3.7.jar//org.trentech.easykits.h2.engine.Database.closeImpl(Database.java:1416)
+	at easykits-2.3.7.jar//org.trentech.easykits.h2.engine.Database.close(Database.java:1373)
+	at easykits-2.3.7.jar//org.trentech.easykits.h2.engine.OnExitDatabaseCloser.onShutdown(OnExitDatabaseCloser.java:85)
+	at easykits-2.3.7.jar//org.trentech.easykits.h2.engine.OnExitDatabaseCloser.run(OnExitDatabaseCloser.java:114)
+Caused by: java.lang.IllegalStateException: zip file closed
+	at java.base/java.util.zip.ZipFile.ensureOpen(ZipFile.java:846)
+	at java.base/java.util.zip.ZipFile.getEntry(ZipFile.java:338)
+	at java.base/java.util.jar.JarFile.getEntry(JarFile.java:517)
+	at java.base/java.util.jar.JarFile.getJarEntry(JarFile.java:472)
+	at org.bukkit.plugin.java.PluginClassLoader.findClass(PluginClassLoader.java:212)
+	... 11 more

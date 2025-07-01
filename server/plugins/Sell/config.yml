@@ -1,0 +1,14 @@
+# Sell's default config
+# Item format:
+# id: price
+# Always make sure there's a .0 at the end of ANY normal integer
+# If you'd like to sell an item with a data value use <id>x<value> as your id
+currency-name: dollars
+items:
+  1: 1.0
+  2: 5.0
+  3: 2.5
+  4: 3.0
+  5: 2.0
+  35: 5.0
+  35x3: 10.0

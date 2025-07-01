@@ -1,0 +1,15 @@
+# Currency Exchange (Added in 1.0.6/A10)
+# You can modify the MaxCurrencySupply, CLVLPrice and RCPrice but do not
+# change the value of CurrencySupply as it will change overtime
+# The price of RACO will change depending on how high or low
+# the currency supply is
+MaxCurrencySupply: 1250000
+CurrencySupply: 1250000
+CLVLpriceLevel: 1
+RCpriceCLVL: 0.1
+# ANY DATA BELOW THIS LINE, DO NOT MODIFY!
+PlayerCLVLData:
+- 0ca217a8-b856-31f3-8997-5a2a34a20253: 0.0
+RacoShopData: []
+SoldHold:
+- {}
